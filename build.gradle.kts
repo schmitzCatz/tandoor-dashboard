@@ -5,9 +5,9 @@ import java.time.LocalDateTime
 import java.time.format.DateTimeFormatter
 
 plugins {
-    id("org.jetbrains.kotlin.plugin.spring") version "2.4.20" 
-    id("org.jetbrains.kotlin.jvm") version "2.4.21"
-    id("org.springframework.boot") version "4.1.1"   
+    id("org.jetbrains.kotlin.jvm") version "2.4.21"   
+    id("org.jetbrains.kotlin.plugin.spring") version "2.4.21" 
+    id("org.springframework.boot") version "4.1.2"   
     id("io.spring.dependency-management") version "1.1.7"
     id("com.gorylenko.gradle-git-properties") version "4.0.1"
     id("com.bmuschko.docker-remote-api") version "10.0.0"
@@ -31,7 +31,7 @@ dependencies {
     implementation(kotlin("reflect"))
 
     runtimeOnly("org.webjars:bootstrap:5.3.8")
-    runtimeOnly("org.webjars.npm:bootstrap-icons:1.13.1")
+    runtimeOnly("org.webjars.npm:bootstrap-icons:1.13.2")
     runtimeOnly("io.micrometer:micrometer-registry-prometheus")
 
     testImplementation("org.springframework.boot:spring-boot-starter-test")
